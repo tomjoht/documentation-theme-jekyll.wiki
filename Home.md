@@ -1,4 +1,1 @@
-To see the two single-sourced versions of the theme, go to these links:
-
-* [Jekyll documentation theme &mdash; designers](http://idratherbetellingstories.com/documentation-theme-jekyll/doc_designers/)
-* [Jekyll documentation theme &mdash; writers](http://idratherbetellingstories.com/documentation-theme-jekyll/doc_writers/)
+To see the two single-sourced versions of the theme with multiple outputs, download the theme and build it following the instructions in the getting started section.  You can also view it here: [http://idratherbewriting.com/documentation-theme-jekyll/](http://idratherbewriting.com/documentation-theme-jekyll/).
